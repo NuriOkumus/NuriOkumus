@@ -16,15 +16,13 @@ I proposed, built and run my department's 5-node K3s cluster. I also work part-t
 - **LINGO:** I lead a 5-student team on gossip learning, where nodes train together without a central server and each one picks its peer by weighing link cost against how different the models are. TÜBİTAK 2209-A proposal submitted. *Python, Mininet-WiFi*
 - **FLManager:** a team platform that lets institutions such as hospitals train a shared model without sharing raw data. *Go, Flower, PyTorch, gRPC*
 - **Department K3s cluster:** live GitOps infrastructure for the department, plus a Go service that sets up student namespaces and deployments. *K3s, ArgoCD, Gitea, Traefik, Go*
-- **TTO work system:** work tracking and quality cycles for the university's Technology Transfer Office, with Claude turning meeting transcripts into tasks. *Odoo, React, TypeScript, Claude API*
+- **TTO work system:** work tracking and quality cycles for the university's Technology Transfer Office, with Claude turning meeting transcripts into tasks. *Odoo, React, Claude API*
 
 Most of these live in private repos. Happy to talk about any of them.
 
-Also: chair and co-founder of the MSKÜ ACM Student Chapter, and a [merged fix in tracel-ai/burn-onnx](https://github.com/tracel-ai/burn-onnx/pull/792) (Rust).
-
 ### Stack
 
-- **Languages:** Go, Python, TypeScript, Swift, Dart, SQL
+- **Languages:** Go, Python, Swift, Dart, SQL
 - **Platform:** Kubernetes (K3s), Docker, ArgoCD, Helm, Kustomize, Traefik, GitHub Actions, Prometheus/Grafana
 - **Backend:** Node.js, REST, gRPC, PostgreSQL, MongoDB, Redis
 - **Also:** WebAssembly (Spin), PyTorch, Flower, Flutter, SwiftUI
