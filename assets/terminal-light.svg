@@ -31,6 +31,6 @@ text{font:15px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#1f2328
 <g class="r" style="animation-delay:0.65s"><text class="k" x="330" y="174">Work</text><text x="440" y="174">MSKÜ Technology Transfer Office</text></g>
 <g class="r" style="animation-delay:0.80s"><text class="k" x="330" y="198">Cluster</text><text x="440" y="198">5-node K3s, GitOps with ArgoCD</text></g>
 <g class="r" style="animation-delay:0.95s"><text class="k" x="330" y="222">Research</text><text x="440" y="222">LINGO, gossip learning</text></g>
-<g class="r" style="animation-delay:1.10s"><text class="k" x="330" y="246">Languages</text><text x="440" y="246">Go, Python, TypeScript, Swift, Dart</text></g>
+<g class="r" style="animation-delay:1.10s"><text class="k" x="330" y="246">Languages</text><text x="440" y="246">Go, Python, Swift, Dart</text></g>
 <g class="r" style="animation-delay:1.25s"><text class="k" x="330" y="270">Community</text><text x="440" y="270">Chair, MSKÜ ACM Student Chapter</text></g>
 <text x="28" y="308" class="g">$</text><rect class="u" x="46" y="295" width="9" height="17"/></svg>
